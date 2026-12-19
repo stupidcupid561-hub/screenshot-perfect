@@ -1,0 +1,22 @@
+{
+  "source": {
+    "type": "github",
+    "url": "https://github.com/pranishk2615-debug/shaadiverse",
+    "commit": "512f74d73ad699308a133e5c1e12510d458c6e84"
+  },
+  "capabilities": [
+    {"capability":"application_code","source":"GitHub React/Vite project","outcome":"migrate","status":"in_progress","next_action":"Import the existing site and preserve its RSVP, venue tools, admin dashboard, QR passes, solver, and integrations."},
+    {"capability":"schema","source":"schema.sql and four Supabase migrations","outcome":"migrate_to_lovable_cloud","status":"pending","next_action":"Recreate the inspected schema safely, correcting the current 8-seat constraint to the requested 10 seats per table."},
+    {"capability":"records","source":"Existing Supabase database","outcome":"pending_export","status":"pending","next_action":"Build schema without production rows; request filtered per-table CSV/JSON exports after preview."},
+    {"capability":"auth_identities","source":"Supabase Auth","outcome":"migrate_to_lovable_cloud","status":"pending_export","next_action":"Request original user IDs and emails after preview; preserve profiles and ownership, then verify first-login flow."},
+    {"capability":"authorization","source":"admins table and is_admin() RPC","outcome":"migrate","status":"pending","next_action":"Recreate server-checked admin roles with protected role storage and no email-only promotion."},
+    {"capability":"uploaded_file_bytes","source":"public/banquet_hall_deck2_wooden_floor.glb in GitHub source","outcome":"preserve_byte_for_byte","status":"pending_verification","next_action":"Copy the original GLB without modification and verify its SHA-256 after import."},
+    {"capability":"external_providers","source":"Meta WhatsApp Cloud API, Google Maps/Weather, AWS/Cognito, OR-Tools service","outcome":"preserve_existing_code_and_provider_choices","status":"pending_configuration","next_action":"Keep server-side provider code; live delivery/lookup remains dependent on existing credentials and deployment settings."},
+    {"capability":"public_endpoints","source":"FastAPI routes and AWS Lambda routes","outcome":"preserve","status":"pending_verification","next_action":"Retain webhook, notification, solver, and AWS route code; verify configured endpoints when credentials/hosting are available."},
+    {"capability":"callbacks_webhooks","source":"Meta WhatsApp webhook and auth callbacks","outcome":"preserve_non_auth_callbacks_and_replace_auth","status":"pending","next_action":"Preserve signed WhatsApp webhook behavior and replace source-auth callbacks only where needed for Cloud Auth."},
+    {"capability":"schedules","source":"AWS EventBridge warmer","outcome":"preserve_if_deployed","status":"pending_configuration","next_action":"Inspect deployment configuration and retain the optional warmer schedule; no live schedule is provisioned in this project."},
+    {"capability":"secrets","source":"Source .env.example variable names","outcome":"do_not_import_values","status":"pending_configuration","next_action":"Keep secret values out of the repository; request only missing third-party credentials through secure project settings when live integration setup is required."},
+    {"capability":"cutover","source":"Source Supabase deployment","outcome":"migrate_to_lovable_cloud","status":"pending","next_action":"Complete Cloud schema and app verification, then import records and user identities before production cutover."},
+    {"capability":"verification","source":"User-provided 16-test acceptance list","outcome":"exercise_safe_preview_checks","status":"pending","next_action":"Run build checks and preview tests; leave live provider, existing-data, and physical hall mapping checks pending if unavailable."}
+  ]
+}
